@@ -1,7 +1,6 @@
 # Python Basics
 
-
-Small Python examples covering core language concepts and object-oriented programming.
+A collection of Python fundamentals, hands-on coding exercises, and examples covering core language concepts and object-oriented programming.
 
 ## Topics
 
